@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Contoh Table](#contoh-table)
-2. [Link](#link)
+2. [Contoh Gambar](#contoh-gambar)
+3. [Link](#link)
 
 # Contoh Table
 Pembuatan table pada Markdown Git
@@ -11,7 +12,7 @@ Pembuatan table pada Markdown Git
 | 3. | Terakhir, ini merupakan deskripsi baris ketiga |
 
 # Contoh Gambar
-
+![Hehe cat](https://github.com/AdityaSidhiq/TechWriter/blob/main/1853adae05ace68f6979cbbac48af2ec.jpg)
 
 # Link
 [Profile LinkedIn](https://www.linkedin.com/in/adityasidhiq/)
