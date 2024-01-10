@@ -2,7 +2,7 @@
 1. [Contoh Table](#contoh-table)
 2. [Contoh Gambar](#contoh-gambar)
 3. [Link](#link)
-
+4. [Fun](#fun)
 # Contoh Table
 Pembuatan table pada Markdown Git
 | No. | Deskripsi |
@@ -19,4 +19,6 @@ Pembuatan table pada Markdown Git
 
 [adityasidhiq@gmail.com](mailto:adityasidhiq@gmail.com)
 
-Welcome to the TechWriter wiki!
+# Fun
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/0tOXxuLcaog/0.jpg)](https://www.youtube.com/watch?v=0tOXxuLcaog)
+
